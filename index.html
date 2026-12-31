@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetWedha Help — Support & Guide</title>
+  <style>
+    :root {
+      --bg: #090e1a;
+      --card: #11192e;
+      --card-2: #17223d;
+      --text: #eef3ff;
+      --muted: #9eb0d8;
+      --accent: #38bdf8;
+      --accent-2: #34d399;
+      --border: rgba(255, 255, 255, 0.1);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Sinhala", sans-serif;
+      background: radial-gradient(circle at top, #0f2942 0%, var(--bg) 58%);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 56px;
+    }
+
+    .wrap { max-width: 900px; margin: 0 auto; }
+
+    .hero {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.16), rgba(52, 211, 153, 0.1));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 { margin: 0 0 8px; font-size: 1.85rem; }
+    .hero p { margin: 0 0 16px; color: var(--muted); }
+
+    .search {
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(9, 14, 26, 0.75);
+      color: var(--text);
+      font-size: 1rem;
+      outline: none;
+    }
+
+    .search:focus { border-color: var(--accent); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .card h2 { margin: 0 0 8px; font-size: 1.15rem; color: var(--accent); }
+    .card p, .card li { color: var(--muted); font-size: 0.95rem; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; }
+
+    .faq {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+    }
+
+    .faq h2 { margin: 0 0 14px; font-size: 1.3rem; }
+
+    details {
+      background: var(--card-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+    }
+
+    summary { cursor: pointer; font-weight: 600; color: var(--text); }
+    details p { margin: 10px 0 0; color: var(--muted); }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--card-2);
+    }
+
+    .btn.primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #06101c;
+      border: none;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <h1>NetWedha Help Center</h1>
+      <p>Install guides, Play Protect steps, signal tips, router selection &amp; common troubleshooting.</p>
+      <input id="searchInput" class="search" type="search" placeholder="Search help... (e.g. Play Protect, router, APK, signal)" />
+    </header>
+
+    <section class="grid">
+      <article class="card searchable">
+        <h2>Install &amp; APK</h2>
+        <ul>
+          <li>Download the latest <code>.apk</code> from GitHub Releases.</li>
+          <li>Allow <em>Install unknown apps</em> for your browser.</li>
+          <li>Re-enable Play Protect after installing.</li>
+        </ul>
+      </article>
+
+      <article class="card searchable">
+        <h2>Signal &amp; Routers</h2>
+        <ul>
+          <li>Place routers away from thick walls and metal obstacles.</li>
+          <li>Match bands &amp; antenna placement to your area.</li>
+          <li>Test speeds at different times of day.</li>
+        </ul>
+      </article>
+
+      <article class="card searchable">
+        <h2>Updates &amp; Support</h2>
+        <ul>
+          <li>Always use official releases from <code>netwedha/NetWedha</code>.</li>
+          <li>Support Email: <a href="mailto:netwedha@gmail.com">netwedha@gmail.com</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="faq">
+      <h2>Frequently Asked Questions</h2>
+
+      <details class="searchable">
+        <summary>Play Protect warning එකක් එන්නේ ඇයි?</summary>
+        <p>NetWedha direct APK එකක් විදිහට GitHub Releases හරහා බෙදාහරින නිසා (Play Store නැති නිසා) warning එන්න පුළුවන්. Play Store → Profile → Play Protect → Settings වලින් තාවකාලිකව OFF කරලා install කරලා, පස්සේ ආයෙ ON කරන්න.</p>
+      </details>
+
+      <details class="searchable">
+        <summary>අලුත්ම update එක ගන්නේ කොහොමද?</summary>
+        <p>Releases page එකට ගිහින් අලුත්ම version එක download කරගන්න.</p>
+      </details>
+
+      <details class="searchable">
+        <summary>Bug එකක් හෝ feature request එකක් report කරන්නේ කොහොමද?</summary>
+        <p>Official repository එකේ Issues tab එක හරහා හෝ <a href="mailto:netwedha@gmail.com">netwedha@gmail.com</a> email එකට විස්තරය එවන්න.</p>
+      </details>
+
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/netwedha/NetWedha/releases/latest" target="_blank" rel="noopener">Download Latest APK</a>
+        <a class="btn" href="mailto:netwedha@gmail.com">Email Support</a>
+        <a class="btn" href="https://netwedha.github.io/netwedha-legal/" target="_blank" rel="noopener">Privacy &amp; Terms</a>
+        <a class="btn" href="https://github.com/netwedha/NetWedha" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </section>
+
+    <footer>
+      NetWedha Help · <a href="mailto:netwedha@gmail.com">netwedha@gmail.com</a> · <a href="https://github.com/netwedha" target="_blank" rel="noopener">@netwedha</a>
+    </footer>
+  </div>
+
+  <script>
+    const input = document.getElementById('searchInput');
+    const items = document.querySelectorAll('.searchable');
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      items.forEach((el) => {
+        el.style.display = el.textContent.toLowerCase().includes(q) ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>
